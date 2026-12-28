@@ -1,0 +1,162 @@
+{
+  "updated_at": "2026-12-28T05:39:00+00:00",
+  "display_date": "Dec 28, 2026",
+  "schedule_label": "Daily at 9:30 AM IST",
+  "source_mode": "curated",
+  "stories": [
+    {
+      "id": "nadella-impact",
+      "category": "AI",
+      "title": "Satya Nadella: Judge AI by Real-World Impact, Not Benchmarks",
+      "summary": "In his essay \"A Golden Age for the Living,\" Microsoft's CEO urged the industry to speed up practical AI adoption using existing cloud, PC, and mobile infrastructure while keeping humans firmly in control.",
+      "bullets": [
+        "Proposes independent controls, task-scoped agent access, audit logs, and emergency stop mechanisms.",
+        "Warns that pouring money into smarter models alone won't guarantee better living standards."
+      ],
+      "metric": "5 Guiding Principles",
+      "source": "ANI News",
+      "date": "Dec 28, 2026",
+      "url": "https://www.aninews.in/news/business/ai-progress-must-be-judged-by-real-world-impact-not-model-benchmarks-satya-nadella20261228074152/"
+    },
+    {
+      "id": "india-banks-cyber",
+      "category": "Cybersecurity",
+      "title": "Axis Bank & Saraswat Bank Report Cyber Incidents Amid Wave",
+      "summary": "Axis Bank disclosed a security incident in a SEBI filing on Dec 27 while Saraswat Co-operative Bank temporarily halted mobile and net banking, capping a turbulent month for Indian financial IT security.",
+      "bullets": [
+        "At least 9 Indian banks and 1 insurer reported cyber incidents in December 2026.",
+        "Axis says digital services remain intact; RBI recently flagged 22 actively exploited flaws."
+      ],
+      "metric": "9+ Banks in Dec",
+      "source": "Elets BFSI",
+      "date": "Dec 28, 2026",
+      "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
+    },
+    {
+      "id": "ai-vc-410b",
+      "category": "AI",
+      "title": "AI Drives Record $410.24B in 2026 VC Mega-Rounds",
+      "summary": "An S&P Global Market Intelligence report shows global $1B+ venture and private equity rounds more than doubled from 2025, heavily concentrated in frontier AI labs, models, and software infrastructure.",
+      "bullets": [
+        "82 mega-rounds through Nov 30 vs. $179.14B across 46 deals in all of 2025.",
+        "Six deals of $10B+ made up 59% of capital; AI models & software took $273B (~67%)."
+      ],
+      "metric": "$410.24B · 82 Deals",
+      "source": "ET Telecom / S&P",
+      "date": "Dec 28, 2026",
+      "url": "https://telecom.economictimes.indiatimes.com/news/internet/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/137095143"
+    },
+    {
+      "id": "cloudflare-radar-2026",
+      "category": "IT & Cloud",
+      "title": "Cloudflare Radar 2026: Bots Hit 60% of HTML Web Traffic",
+      "summary": "Cloudflare's annual Internet review found automated requests jumped 94% from January to November while human traffic rose 27%, alongside major gains in post-quantum encryption adoption.",
+      "bullets": [
+        "Claude led AI agent requests with a 50% average share in Q4 (agents = 1% of verified bots).",
+        "Post-quantum TLS now protects 73% of human HTTPS connections, up from ~60%."
+      ],
+      "metric": "73% PQ-TLS Adoption",
+      "source": "InfoQ",
+      "date": "Dec 26, 2026",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/"
+    },
+    {
+      "id": "aws-ebs-adaptive",
+      "category": "IT & Cloud",
+      "title": "AWS Launches Usage-Based EBS Adaptive & Multi-AZ Volumes",
+      "summary": "Amazon Web Services introduced Adaptive Volumes (gp3a and io2a) that bill strictly on stored data rather than provisioned capacity, cutting costs for underutilized cloud workloads.",
+      "bullets": [
+        "New Multi-AZ EBS volumes synchronously replicate data across two Availability Zones.",
+        "Enables zero-data-loss failover for stateful enterprise applications on AWS."
+      ],
+      "metric": "gp3a & io2a Live",
+      "source": "InfoQ",
+      "date": "Dec 26, 2026",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/"
+    },
+    {
+      "id": "gcloud-ciso-2026",
+      "category": "Cybersecurity",
+      "title": "Identity Compromise Drove 83% of Cloud & SaaS Intrusions",
+      "summary": "Google Cloud CISO Chris Betz highlighted how autonomous tools compressed attacker timelines in 2026, making security fundamentals and retiring legacy credential debt critical heading into 2027.",
+      "bullets": [
+        "LLM-assisted discovery helped double monthly CVE disclosures between Jan and Jul 2026.",
+        "Urges phishing-resistant MFA, short-lived credentials for AI agents, and cryptographic BOMs."
+      ],
+      "metric": "83% Identity-Linked",
+      "source": "Google Cloud Blog",
+      "date": "Dec 22, 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026"
+    },
+    {
+      "id": "intel-gpu-d270",
+      "category": "Hardware",
+      "title": "Intel GPU D270 Clears 2,000 Tokens/sec on Qwen4",
+      "summary": "Intel's December software stack update unlocks kernel-level vLLM and SGLang support on its D270 (\"Crescent Island\") data-center accelerator, targeting long-context and multi-step agent inference.",
+      "bullets": [
+        "Adds sparse-attention KV caches, linear-attention states, and multi-token prediction.",
+        "Follows reports of nearly $2.2B in customer commitments for the inference-focused GPU."
+      ],
+      "metric": "2,000+ tok/s",
+      "source": "MLQ.ai / Intel",
+      "date": "Dec 27, 2026",
+      "url": "https://mlq.ai/news/intel-gpu-d270-clears-2000-tokenssec-on-qwen4-with-vllm-sglang/"
+    },
+    {
+      "id": "xpeng-physical-ai",
+      "category": "Hardware",
+      "title": "XPENG Chip Unit Signs Heavy-Duty Physical AI Alliance",
+      "summary": "XPENG unveiled its external chip commercialization unit alongside Senior Intelligent Driving and JOYNEXT to build L4 autonomous domain controllers for trunk-line logistics and industrial sites.",
+      "bullets": [
+        "Built around the 750 TOPS Turing AI chip supporting up to 30B-parameter on-device models.",
+        "Success will be measured by cost per tonne-kilometer, utilization, and energy efficiency."
+      ],
+      "metric": "750 TOPS On-Device",
+      "source": "Unite.AI",
+      "date": "Dec 28, 2026",
+      "url": "https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/"
+    },
+    {
+      "id": "guardian-ai-poll",
+      "category": "Policy",
+      "title": "Transatlantic Poll Shows High Distrust & Push to Slow AI",
+      "summary": "A YouGov survey across the US, UK, Denmark, France, Germany, and Italy found pessimism about AI's societal impact outpaces optimism roughly 2-to-1, with bipartisan backing for stronger rules.",
+      "bullets": [
+        "62–80% have little or no confidence in AI firms to develop technology responsibly.",
+        "54–61% favor slowing AI development down; 49–71% say regulation is too light."
+      ],
+      "metric": "62–80% Distrust",
+      "source": "The Guardian",
+      "date": "Dec 26, 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+    },
+    {
+      "id": "india-algo-audits",
+      "category": "Policy",
+      "title": "India IT Minister Calls for Independent Algorithm Audits",
+      "summary": "Union Minister Ashwini Vaishnaw pushed for independent experts to audit online platform recommendation algorithms to safeguard children, alongside stricter age-gating and ad-tracking limits.",
+      "bullets": [
+        "Part of a new online safety consultation paper released by the IT Ministry.",
+        "Emphasizes stronger parental controls and curbing targeted ads aimed at minors."
+      ],
+      "metric": "MeitY Consultation",
+      "source": "ANI / PIB",
+      "date": "Dec 27, 2026",
+      "url": "https://www.aninews.in/news/business/vaishnaw-calls-for-independent-audits-of-online-platforms-algorithms-to-protect-children20261227155248/"
+    },
+    {
+      "id": "gadgets-2026-roundup",
+      "category": "Tech",
+      "title": "2026 Tech Standouts: MacBook Neo, iPhone Duo & EU Batteries",
+      "summary": "Even as AI data-center buildouts fueled \"RAMageddon\" component price hikes, 2026 brought standout hardware shifts—from a budget MacBook on an iPhone chip to slimmer smart rings.",
+      "bullets": [
+        "Apple launched the £599 MacBook Neo (later +£100) and £1,999 foldable iPhone Duo.",
+        "EU user-replaceable battery mandate takes effect Feb 18, 2027 across many devices."
+      ],
+      "metric": "EU Rule: Feb 2027",
+      "source": "The Guardian",
+      "date": "Dec 27, 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5"
+    }
+  ]
+}

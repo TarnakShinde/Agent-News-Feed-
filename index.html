@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Daily curated Technology, AI, IT & Cloud, Cybersecurity, Hardware, and Policy news in a swipeable card deck." />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+  <title>TechPulse — Daily Tech, AI &amp; IT Briefing</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 17h4l3-7 3 12 3-5h3' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-soft: #eef2f7;
+      --border: #dde3ee;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-fg: #ffffff;
+      --link: #1d4ed8;
+      --success: #16a34a;
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.14), 0 2px 8px -2px rgba(15, 23, 42, 0.06);
+
+      --cat-ai: #7c3aed;
+      --cat-cloud: #0284c7;
+      --cat-cyber: #dc2626;
+      --cat-hw: #d97706;
+      --cat-policy: #0d9488;
+      --cat-tech: #2563eb;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111a2e;
+      --surface-soft: #19243d;
+      --border: #253352;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-fg: #ffffff;
+      --link: #60a5fa;
+      --success: #22c55e;
+      --shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.65), 0 2px 10px -2px rgba(0, 0, 0, 0.35);
+
+      --cat-ai: #a78bfa;
+      --cat-cloud: #38bdf8;
+      --cat-cyber: #f87171;
+      --cat-hw: #fbbf24;
+      --cat-policy: #2dd4bf;
+      --cat-tech: #60a5fa;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: max(16px, env(safe-area-inset-top)) 14px max(20px, env(safe-area-inset-bottom));
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 35%, transparent);
+    }
+    .brand-text h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--success);
+      flex-shrink: 0;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .icon-btn:hover { color: var(--text); border-color: color-mix(in srgb, var(--primary) 45%, var(--border)); }
+    .icon-btn.active {
+      color: var(--primary);
+      border-color: var(--primary);
+      background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+    }
+
+    /* Filter strip */
+    .filter-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex: 1;
+      min-width: 0;
+      padding: 2px 0;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .cat-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.16s ease;
+    }
+    .cat-pill:hover { color: var(--text); }
+    .cat-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+    }
+    .counter {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* Swipeable Stage */
+    .deck-stage {
+      position: relative;
+      width: 100%;
+      height: clamp(345px, 56dvh, 430px);
+      margin: 2px 0;
+    }
+    .peek {
+      position: absolute;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.25s ease;
+    }
+    .peek-1 { inset: 8px 10px 0 10px; opacity: 0.72; transform: translateY(6px) scale(0.985); }
+    .peek-2 { inset: 14px 20px 0 20px; opacity: 0.42; transform: translateY(12px) scale(0.96); }
+
+    .card {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+      cursor: grab;
+      will-change: transform, opacity;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+      overflow: hidden;
+    }
+    .card.dragging { transition: none; cursor: grabbing; }
+    .card.entering { transition: none; }
+    .card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+    .swipe-badge {
+      position: absolute;
+      top: 18px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 10;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+    }
+    .swipe-next {
+      right: 18px;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      transform: rotate(7deg);
+    }
+    .swipe-prev {
+      left: 18px;
+      border: 2px solid var(--cat-cloud);
+      color: var(--cat-cloud);
+      transform: rotate(-7deg);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .meta-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .badge-dot { width: 6px; height: 6px; border-radius: 999px; }
+    .meta-source {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .card-icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .card-icon-btn:hover { background: var(--surface-soft); color: var(--text); }
+    .card-icon-btn.saved { color: var(--primary); }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+      flex: 1;
+      overflow: hidden;
+    }
+    .card-title {
+      margin: 0;
+      font-size: clamp(18px, 4.4vw, 22px);
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .bullets {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--text);
+    }
+    .bullets .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .metric {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 62%;
+    }
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--link);
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .source-link:hover { text-decoration: underline; }
+
+    /* Done / Empty card */
+    .done-card {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 12px;
+    }
+    .done-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--primary) 15%, transparent);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+    }
+    .done-card h2 { margin: 0; font-size: 20px; }
+    .done-card p { margin: 0; font-size: 13.5px; color: var(--muted); max-width: 300px; line-height: 1.5; }
+    .done-btns { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; justify-content: center; }
+
+    /* Bottom controls */
+    .controls-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .progress {
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--primary);
+      transition: width 0.28s ease;
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.16s ease, background-color 0.16s ease;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn:hover:not(:disabled) { background: var(--surface-soft); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+    }
+    .btn-primary:hover:not(:disabled) { opacity: 0.92; background: var(--primary); }
+
+    .hint {
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--text);
+      color: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .hidden { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card, .peek, .progress-fill, .cat-pill, .btn, .toast { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>TechPulse Briefing</h1>
+          <div class="brand-sub">
+            <span class="live-dot"></span>
+            <span id="updated-label">Daily at 9:30 AM IST</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="saved-toggle" class="icon-btn" type="button" title="Toggle saved stories" aria-pressed="false">
+          <svg id="saved-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span id="saved-count">0</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Toggle dark/light theme" aria-label="Toggle theme">
+          <svg id="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="filter-row">
+      <div id="filter-bar" class="filter-bar" role="tablist" aria-label="News categories"></div>
+      <span id="counter" class="counter">0/0</span>
+    </div>
+
+    <main class="deck-stage">
+      <div id="peek-2" class="peek peek-2"></div>
+      <div id="peek-1" class="peek peek-1"></div>
+
+      <article id="active-card" class="card hidden" tabindex="0" aria-live="polite">
+        <div id="swipe-next" class="swipe-badge swipe-next">Next &rarr;</div>
+        <div id="swipe-prev" class="swipe-badge swipe-prev">&larr; Prev</div>
+        <div id="card-content" style="display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:12px;min-width:0;"></div>
+      </article>
+
+      <section id="done-view" class="done-card hidden">
+        <div class="done-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h2 id="done-title">You&rsquo;re all caught up!</h2>
+        <p id="done-sub">Fresh Tech, AI, and IT stories refresh automatically every morning at 9:30 AM IST.</p>
+        <div class="done-btns">
+          <button id="restart-btn" class="btn btn-primary" type="button">Restart Deck</button>
+          <button id="review-saved-btn" class="btn hidden" type="button">View Saved</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="controls-wrap">
+      <div class="progress"><div id="progress-fill" class="progress-fill"></div></div>
+      <div class="nav-bar">
+        <button id="prev-btn" class="btn" type="button" aria-label="Previous story">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          Prev
+        </button>
+        <span class="hint">Swipe card &larr; / &rarr;</span>
+        <button id="next-btn" class="btn btn-primary" type="button" aria-label="Next story">
+          Next
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CATEGORY_COLORS = {
+      'AI': 'var(--cat-ai)',
+      'IT & Cloud': 'var(--cat-cloud)',
+      'Cybersecurity': 'var(--cat-cyber)',
+      'Hardware': 'var(--cat-hw)',
+      'Policy': 'var(--cat-policy)',
+      'Tech': 'var(--cat-tech)'
+    };
+    const CATEGORIES = ['All', 'AI', 'IT & Cloud', 'Cybersecurity', 'Hardware', 'Policy', 'Tech'];
+    const SAVED_KEY = 'techpulse_saved_v1';
+    const THEME_KEY = 'techpulse_theme_v1';
+
+    // Theme setup
+    function applyTheme(mode) {
+      document.documentElement.setAttribute('data-theme', mode);
+      const icon = document.getElementById('theme-icon');
+      icon.innerHTML = mode === 'dark'
+        ? '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+    }
+    const initialTheme = (() => {
+      try {
+        const stored = localStorage.getItem(THEME_KEY);
+        if (stored === 'dark' || stored === 'light') return stored;
+      } catch (_) {}
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    })();
+    applyTheme(initialTheme);
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    });
+
+    // Bookmarks store (stores full story snapshot so saved items survive daily refreshes!)
+    let savedMap = {};
+    try {
+      const raw = localStorage.getItem(SAVED_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) savedMap = parsed;
+      }
+    } catch (_) {}
+
+    function persistSaved() {
+      try { localStorage.setItem(SAVED_KEY, JSON.stringify(savedMap)); } catch (_) {}
+    }
+
+    let stories = [];
+    let filtered = [];
+    let activeCategory = 'All';
+    let showSavedOnly = false;
+    let currentIndex = 0;
+    let isAnimating = false;
+    let scheduleLabel = 'Daily at 9:30 AM IST';
+
+    const el = {
+      updated: document.getElementById('updated-label'),
+      filterBar: document.getElementById('filter-bar'),
+      savedToggle: document.getElementById('saved-toggle'),
+      savedIcon: document.getElementById('saved-icon'),
+      savedCount: document.getElementById('saved-count'),
+      counter: document.getElementById('counter'),
+      activeCard: document.getElementById('active-card'),
+      cardContent: document.getElementById('card-content'),
+      peek1: document.getElementById('peek-1'),
+      peek2: document.getElementById('peek-2'),
+      doneView: document.getElementById('done-view'),
+      doneTitle: document.getElementById('done-title'),
+      doneSub: document.getElementById('done-sub'),
+      restartBtn: document.getElementById('restart-btn'),
+      reviewSavedBtn: document.getElementById('review-saved-btn'),
+      prevBtn: document.getElementById('prev-btn'),
+      nextBtn: document.getElementById('next-btn'),
+      progressFill: document.getElementById('progress-fill'),
+      swipeNext: document.getElementById('swipe-next'),
+      swipePrev: document.getElementById('swipe-prev'),
+      toast: document.getElementById('toast')
+    };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      el.toast.textContent = msg;
+      el.toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2000);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function safeUrl(url) {
+      try {
+        const u = new URL(url);
+        return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
+      } catch (_) {
+        return '#';
+      }
+    }
+
+    function applyFilter() {
+      if (showSavedOnly) {
+        filtered = Object.values(savedMap);
+      } else if (activeCategory === 'All') {
+        filtered = [...stories];
+      } else {
+        filtered = stories.filter(s => s.category === activeCategory);
+      }
+      currentIndex = 0;
+      renderFilters();
+      renderCard();
+    }
+
+    function renderFilters() {
+      el.filterBar.innerHTML = '';
+      CATEGORIES.forEach(cat => {
+        const active = !showSavedOnly && activeCategory === cat;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.role = 'tab';
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        btn.className = active ? 'cat-pill active' : 'cat-pill';
+        btn.textContent = cat;
+        btn.addEventListener('click', () => {
+          showSavedOnly = false;
+          activeCategory = cat;
+          applyFilter();
+        });
+        el.filterBar.appendChild(btn);
+      });
+
+      const count = Object.keys(savedMap).length;
+      el.savedCount.textContent = String(count);
+      el.savedToggle.classList.toggle('active', showSavedOnly);
+      el.savedToggle.setAttribute('aria-pressed', showSavedOnly ? 'true' : 'false');
+      el.savedIcon.setAttribute('fill', showSavedOnly ? 'currentColor' : 'none');
+    }
+
+    function renderCard() {
+      const total = filtered.length;
+      if (total === 0) {
+        el.activeCard.classList.add('hidden');
+        el.peek1.classList.add('hidden');
+        el.peek2.classList.add('hidden');
+        el.doneView.classList.remove('hidden');
+        el.doneTitle.textContent = showSavedOnly ? 'No saved stories yet' : 'No stories in this category';
+        el.doneSub.textContent = showSavedOnly
+          ? 'Tap the bookmark icon on any card to keep it here even after tomorrow\'s refresh.'
+          : 'Try switching to another category to keep reading today\'s briefing.';
+        el.restartBtn.textContent = 'Back to All';
+        el.reviewSavedBtn.classList.add('hidden');
+        el.counter.textContent = '0/0';
+        el.progressFill.style.width = '0%';
+        el.prevBtn.disabled = true;
+        el.nextBtn.disabled = true;
+        return;
+      }
+
+      if (currentIndex >= total) {
+        el.activeCard.classList.add('hidden');
+        el.peek1.classList.add('hidden');
+        el.peek2.classList.add('hidden');
+        el.doneView.classList.remove('hidden');
+        el.doneTitle.textContent = showSavedOnly ? 'All saved stories reviewed!' : "You're all caught up!";
+        const savedN = Object.keys(savedMap).length;
+        el.doneSub.textContent = `Reviewed ${total} ${total === 1 ? 'story' : 'stories'}${savedN ? ` · ${savedN} saved` : ''}. Next update: ${scheduleLabel}.`;
+        el.restartBtn.textContent = 'Restart Deck';
+        if (!showSavedOnly && savedN > 0) {
+          el.reviewSavedBtn.classList.remove('hidden');
+          el.reviewSavedBtn.textContent = `View Saved (${savedN})`;
+        } else {
+          el.reviewSavedBtn.classList.add('hidden');
+        }
+        el.counter.textContent = `${total}/${total}`;
+        el.progressFill.style.width = '100%';
+        el.prevBtn.disabled = false;
+        el.nextBtn.disabled = true;
+        return;
+      }
+
+      el.doneView.classList.add('hidden');
+      el.activeCard.classList.remove('hidden');
+      el.peek1.classList.toggle('hidden', currentIndex + 1 >= total);
+      el.peek2.classList.toggle('hidden', currentIndex + 2 >= total);
+
+      const s = filtered[currentIndex];
+      const accent = CATEGORY_COLORS[s.category] || 'var(--cat-tech)';
+      const isSaved = Boolean(savedMap[s.id]);
+      const bullets = Array.isArray(s.bullets) ? s.bullets.slice(0, 2) : [];
+
+      el.cardContent.innerHTML = `
+        <div class="card-body">
+          <div class="card-top">
+            <div class="meta-left">
+              <span class="badge" style="background: color-mix(in srgb, ${accent} 16%, transparent); color: ${accent};">
+                <span class="badge-dot" style="background:${accent};"></span>
+                ${escapeHtml(s.category)}
+              </span>
+              <span class="meta-source">${escapeHtml(s.source)} &middot; ${escapeHtml(s.date)}</span>
+            </div>
+            <div class="card-actions">
+              <button id="share-btn" class="card-icon-btn" type="button" title="Share story" aria-label="Share story">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+              <button id="bookmark-btn" class="card-icon-btn ${isSaved ? 'saved' : ''}" type="button" title="${isSaved ? 'Remove bookmark' : 'Save story'}" aria-label="${isSaved ? 'Remove bookmark' : 'Save story'}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <h2 class="card-title">${escapeHtml(s.title)}</h2>
+          <p class="card-summary">${escapeHtml(s.summary)}</p>
+          ${bullets.length ? `
+            <ul class="bullets">
+              ${bullets.map(b => `<li><span class="dot" style="background:${accent};"></span><span>${escapeHtml(b)}</span></li>`).join('')}
+            </ul>` : ''}
+        </div>
+
+        <div class="card-footer">
+          <span class="metric">${escapeHtml(s.metric || s.source)}</span>
+          <a class="source-link" href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">
+            Read source
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      `;
+
+      const bmBtn = document.getElementById('bookmark-btn');
+      bmBtn.addEventListener('pointerdown', e => e.stopPropagation());
+      bmBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        toggleBookmark(s);
+      });
+
+      const shBtn = document.getElementById('share-btn');
+      shBtn.addEventListener('pointerdown', e => e.stopPropagation());
+      shBtn.addEventListener('click', async e => {
+        e.stopPropagation();
+        const url = safeUrl(s.url);
+        try {
+          if (navigator.share) {
+            await navigator.share({ title: s.title, text: s.summary, url });
+          } else {
+            await navigator.clipboard.writeText(`${s.title} — ${url}`);
+            showToast('Link copied to clipboard');
+          }
+        } catch (_) {}
+      });
+
+      el.counter.textContent = `${currentIndex + 1}/${total}`;
+      el.progressFill.style.width = `${Math.round(((currentIndex + 1) / total) * 100)}%`;
+      el.prevBtn.disabled = currentIndex === 0;
+      el.nextBtn.disabled = false;
+      el.nextBtn.innerHTML = currentIndex === total - 1
+        ? `Finish <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`
+        : `Next <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>`;
+    }
+
+    function toggleBookmark(story) {
+      if (savedMap[story.id]) {
+        delete savedMap[story.id];
+        showToast('Removed from saved');
+      } else {
+        savedMap[story.id] = story;
+        showToast('Saved for later');
+      }
+      persistSaved();
+      renderFilters();
+      if (showSavedOnly) {
+        filtered = Object.values(savedMap);
+        if (currentIndex >= filtered.length) currentIndex = Math.max(0, filtered.length - 1);
+      }
+      renderCard();
+    }
+
+    function resetBadges() {
+      el.swipeNext.style.opacity = '0';
+      el.swipePrev.style.opacity = '0';
+    }
+
+    function transitionCard(direction) {
+      if (isAnimating || filtered.length === 0) return;
+      if (direction === 1 && currentIndex >= filtered.length) return;
+      if (direction === -1 && currentIndex <= 0) return;
+
+      isAnimating = true;
+      const exitX = direction === 1 ? -460 : 460;
+      const exitRot = direction === 1 ? -15 : 15;
+      el.activeCard.style.transform = `translate3d(${exitX}px, 18px, 0) rotate(${exitRot}deg)`;
+      el.activeCard.style.opacity = '0';
+      resetBadges();
+
+      setTimeout(() => {
+        currentIndex += direction;
+        el.activeCard.classList.add('entering');
+        el.activeCard.style.transform = `translate3d(${direction === 1 ? 38 : -38}px, 10px, 0) scale(0.97)`;
+        el.activeCard.style.opacity = '0';
+        renderCard();
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            el.activeCard.classList.remove('entering');
+            el.activeCard.style.transform = 'translate3d(0, 0, 0) rotate(0deg) scale(1)';
+            el.activeCard.style.opacity = '1';
+            setTimeout(() => { isAnimating = false; }, 230);
+          });
+        });
+      }, 185);
+    }
+
+    // Touch & pointer drag physics
+    let pointerDown = false, startX = 0, startY = 0, dx = 0, dy = 0, lockAxis = null;
+    const SWIPE_THRESHOLD = 78;
+
+    el.activeCard.addEventListener('pointerdown', e => {
+      if (isAnimating || e.target.closest('a, button')) return;
+      pointerDown = true;
+      startX = e.clientX;
+      startY = e.clientY;
+      dx = 0; dy = 0; lockAxis = null;
+      el.activeCard.classList.add('dragging');
+      try { el.activeCard.setPointerCapture(e.pointerId); } catch (_) {}
+    });
+
+    el.activeCard.addEventListener('pointermove', e => {
+      if (!pointerDown) return;
+      dx = e.clientX - startX;
+      dy = e.clientY - startY;
+      if (!lockAxis && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+        lockAxis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
+      }
+      if (lockAxis !== 'x') return;
+
+      const resist = (currentIndex === 0 && dx > 0) ? 0.25 : 1;
+      const moveX = dx * resist;
+      el.activeCard.style.transform = `translate3d(${moveX}px, ${Math.abs(moveX) * 0.03}px, 0) rotate(${moveX * 0.045}deg)`;
+
+      if (dx < -20) {
+        el.swipeNext.style.opacity = String(Math.min(1, (-dx - 20) / 60));
+        el.swipePrev.style.opacity = '0';
+      } else if (dx > 20 && currentIndex > 0) {
+        el.swipePrev.style.opacity = String(Math.min(1, (dx - 20) / 60));
+        el.swipeNext.style.opacity = '0';
+      } else {
+        resetBadges();
+      }
+    });
+
+    function endDrag(e) {
+      if (!pointerDown) return;
+      pointerDown = false;
+      el.activeCard.classList.remove('dragging');
+      try { el.activeCard.releasePointerCapture(e.pointerId); } catch (_) {}
+
+      if (lockAxis === 'x' && dx <= -SWIPE_THRESHOLD) transitionCard(1);
+      else if (lockAxis === 'x' && dx >= SWIPE_THRESHOLD && currentIndex > 0) transitionCard(-1);
+      else {
+        el.activeCard.style.transform = 'translate3d(0, 0, 0) rotate(0deg) scale(1)';
+        resetBadges();
+      }
+      dx = 0; dy = 0; lockAxis = null;
+    }
+    el.activeCard.addEventListener('pointerup', endDrag);
+    el.activeCard.addEventListener('pointercancel', endDrag);
+
+    // Controls
+    el.prevBtn.addEventListener('click', () => {
+      if (currentIndex >= filtered.length && filtered.length > 0) {
+        currentIndex = filtered.length - 1;
+        renderCard();
+      } else transitionCard(-1);
+    });
+    el.nextBtn.addEventListener('click', () => transitionCard(1));
+    el.savedToggle.addEventListener('click', () => { showSavedOnly = !showSavedOnly; applyFilter(); });
+    el.restartBtn.addEventListener('click', () => {
+      if (filtered.length === 0) { showSavedOnly = false; activeCategory = 'All'; }
+      currentIndex = 0;
+      applyFilter();
+    });
+    el.reviewSavedBtn.addEventListener('click', () => { showSavedOnly = true; applyFilter(); });
+
+    document.addEventListener('keydown', e => {
+      if (e.target.closest('a, button, input')) return;
+      if (e.key === 'ArrowRight' || e.key === 'j') transitionCard(1);
+      else if (e.key === 'ArrowLeft' || e.key === 'k') {
+        if (currentIndex >= filtered.length && filtered.length > 0) {
+          currentIndex = filtered.length - 1;
+          renderCard();
+        } else transitionCard(-1);
+      } else if (e.key === 's' && filtered[currentIndex]) {
+        toggleBookmark(filtered[currentIndex]);
+      } else if (e.key === 'r') {
+        currentIndex = 0;
+        renderCard();
+      }
+    });
+
+    // Load live news.json (auto-updated daily by GitHub Actions)
+    async function loadNews() {
+      try {
+        const res = await fetch(`./news.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        stories = Array.isArray(data.stories) ? data.stories : [];
+        if (data.schedule_label) scheduleLabel = data.schedule_label;
+        const label = data.display_date ? `Updated ${data.display_date} · ${scheduleLabel}` : scheduleLabel;
+        el.updated.textContent = label;
+      } catch (err) {
+        el.updated.textContent = 'Serve via GitHub Pages or local HTTP server';
+        el.doneView.classList.remove('hidden');
+        el.doneTitle.textContent = 'Unable to load news.json';
+        el.doneSub.textContent = 'Deploy this folder to GitHub Pages (or run a local HTTP server) so the browser can fetch news.json.';
+        el.restartBtn.textContent = 'Retry';
+        el.restartBtn.onclick = () => location.reload();
+        return;
+      }
+      applyFilter();
+    }
+
+    loadNews();
+  </script>
+</body>
+</html>

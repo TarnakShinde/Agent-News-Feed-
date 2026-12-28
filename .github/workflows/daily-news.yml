@@ -1,0 +1,43 @@
+name: Daily Tech, AI & IT News Refresh
+
+on:
+  schedule:
+    # 04:00 UTC = 9:30 AM IST (India Standard Time, UTC+5:30)
+    # To switch to 9:30 AM PST (UTC-8), use: "30 17 * * *"
+    - cron: "0 4 * * *"
+  workflow_dispatch: # Lets you click "Run workflow" manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and curate latest news
+        env:
+          # Optional: add GEMINI_API_KEY in Repo Settings -> Secrets -> Actions
+          # for AI-polished summaries and bullet points. Works without it too.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_STORIES: "15"
+        run: python3 scripts/fetch_news.py
+
+      - name: Commit updated news.json
+        run: |
+          if git diff --quiet news.json; then
+            echo "No changes in news.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          git commit -m "chore: refresh daily tech briefing ($(date -u +%Y-%m-%d))"
+          git push
