@@ -1,162 +1,219 @@
 {
-  "updated_at": "2026-12-28T05:39:00+00:00",
-  "display_date": "Dec 28, 2026",
+  "updated_at": "2026-12-29T12:10:52.492056+00:00",
+  "display_date": "Dec 29, 2026",
   "schedule_label": "Daily at 9:30 AM IST",
-  "source_mode": "curated",
+  "source_mode": "rss",
+  "feeds_ok": 13,
   "stories": [
     {
-      "id": "nadella-impact",
+      "id": "711573dcb633",
       "category": "AI",
-      "title": "Satya Nadella: Judge AI by Real-World Impact, Not Benchmarks",
-      "summary": "In his essay \"A Golden Age for the Living,\" Microsoft's CEO urged the industry to speed up practical AI adoption using existing cloud, PC, and mobile infrastructure while keeping humans firmly in control.",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed...",
       "bullets": [
-        "Proposes independent controls, task-scoped agent access, audit logs, and emergency stop mechanisms.",
-        "Warns that pouring money into smarter models alone won't guarantee better living standards."
+        "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some...",
+        "Full technical details and context available from The Verge."
       ],
-      "metric": "5 Guiding Principles",
-      "source": "ANI News",
-      "date": "Dec 28, 2026",
-      "url": "https://www.aninews.in/news/business/ai-progress-must-be-judged-by-real-world-impact-not-model-benchmarks-satya-nadella20261228074152/"
+      "metric": "The Verge",
+      "source": "The Verge",
+      "date": "Dec 29, 2026",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
-      "id": "india-banks-cyber",
+      "id": "1f8a48d3aba0",
       "category": "Cybersecurity",
-      "title": "Axis Bank & Saraswat Bank Report Cyber Incidents Amid Wave",
-      "summary": "Axis Bank disclosed a security incident in a SEBI filing on Dec 27 while Saraswat Co-operative Bank temporarily halted mobile and net banking, capping a turbulent month for Indian financial IT security.",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by...",
       "bullets": [
-        "At least 9 Indian banks and 1 insurer reported cyber incidents in December 2026.",
-        "Axis says digital services remain intact; RBI recently flagged 22 actively exploited flaws."
+        "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication...",
+        "Full technical details and context available from BleepingComputer."
       ],
-      "metric": "9+ Banks in Dec",
-      "source": "Elets BFSI",
-      "date": "Dec 28, 2026",
-      "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
+      "metric": "BleepingComputer",
+      "source": "BleepingComputer",
+      "date": "Dec 29, 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
     },
     {
-      "id": "ai-vc-410b",
-      "category": "AI",
-      "title": "AI Drives Record $410.24B in 2026 VC Mega-Rounds",
-      "summary": "An S&P Global Market Intelligence report shows global $1B+ venture and private equity rounds more than doubled from 2025, heavily concentrated in frontier AI labs, models, and software infrastructure.",
-      "bullets": [
-        "82 mega-rounds through Nov 30 vs. $179.14B across 46 deals in all of 2025.",
-        "Six deals of $10B+ made up 59% of capital; AI models & software took $273B (~67%)."
-      ],
-      "metric": "$410.24B · 82 Deals",
-      "source": "ET Telecom / S&P",
-      "date": "Dec 28, 2026",
-      "url": "https://telecom.economictimes.indiatimes.com/news/internet/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/137095143"
-    },
-    {
-      "id": "cloudflare-radar-2026",
+      "id": "9b6afe853cdf",
       "category": "IT & Cloud",
-      "title": "Cloudflare Radar 2026: Bots Hit 60% of HTML Web Traffic",
-      "summary": "Cloudflare's annual Internet review found automated requests jumped 94% from January to November while human traffic rose 27%, alongside major gains in post-quantum encryption adoption.",
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting...",
       "bullets": [
-        "Claude led AI agent requests with a 50% average share in Q4 (agents = 1% of verified bots).",
-        "Post-quantum TLS now protects 73% of human HTTPS connections, up from ~60%."
+        "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search...",
+        "It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based..."
       ],
-      "metric": "73% PQ-TLS Adoption",
+      "metric": "InfoQ",
       "source": "InfoQ",
-      "date": "Dec 26, 2026",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/"
+      "date": "Dec 29, 2026",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "id": "aws-ebs-adaptive",
-      "category": "IT & Cloud",
-      "title": "AWS Launches Usage-Based EBS Adaptive & Multi-AZ Volumes",
-      "summary": "Amazon Web Services introduced Adaptive Volumes (gp3a and io2a) that bill strictly on stored data rather than provisioned capacity, cutting costs for underutilized cloud workloads.",
-      "bullets": [
-        "New Multi-AZ EBS volumes synchronously replicate data across two Availability Zones.",
-        "Enables zero-data-loss failover for stateful enterprise applications on AWS."
-      ],
-      "metric": "gp3a & io2a Live",
-      "source": "InfoQ",
-      "date": "Dec 26, 2026",
-      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/"
-    },
-    {
-      "id": "gcloud-ciso-2026",
-      "category": "Cybersecurity",
-      "title": "Identity Compromise Drove 83% of Cloud & SaaS Intrusions",
-      "summary": "Google Cloud CISO Chris Betz highlighted how autonomous tools compressed attacker timelines in 2026, making security fundamentals and retiring legacy credential debt critical heading into 2027.",
-      "bullets": [
-        "LLM-assisted discovery helped double monthly CVE disclosures between Jan and Jul 2026.",
-        "Urges phishing-resistant MFA, short-lived credentials for AI agents, and cryptographic BOMs."
-      ],
-      "metric": "83% Identity-Linked",
-      "source": "Google Cloud Blog",
-      "date": "Dec 22, 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026"
-    },
-    {
-      "id": "intel-gpu-d270",
+      "id": "6eb6dc34d3f4",
       "category": "Hardware",
-      "title": "Intel GPU D270 Clears 2,000 Tokens/sec on Qwen4",
-      "summary": "Intel's December software stack update unlocks kernel-level vLLM and SGLang support on its D270 (\"Crescent Island\") data-center accelerator, targeting long-context and multi-step agent inference.",
+      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly...",
+      "summary": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
       "bullets": [
-        "Adds sparse-attention KV caches, linear-attention states, and multi-token prediction.",
-        "Follows reports of nearly $2.2B in customer commitments for the inference-focused GPU."
+        "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea...",
+        "Full technical details and context available from Tom's Hardware."
       ],
-      "metric": "2,000+ tok/s",
-      "source": "MLQ.ai / Intel",
-      "date": "Dec 27, 2026",
-      "url": "https://mlq.ai/news/intel-gpu-d270-clears-2000-tokenssec-on-qwen4-with-vllm-sglang/"
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 29, 2026",
+      "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
     },
     {
-      "id": "xpeng-physical-ai",
-      "category": "Hardware",
-      "title": "XPENG Chip Unit Signs Heavy-Duty Physical AI Alliance",
-      "summary": "XPENG unveiled its external chip commercialization unit alongside Senior Intelligent Driving and JOYNEXT to build L4 autonomous domain controllers for trunk-line logistics and industrial sites.",
-      "bullets": [
-        "Built around the 750 TOPS Turing AI chip supporting up to 30B-parameter on-device models.",
-        "Success will be measured by cost per tonne-kilometer, utilization, and energy efficiency."
-      ],
-      "metric": "750 TOPS On-Device",
-      "source": "Unite.AI",
-      "date": "Dec 28, 2026",
-      "url": "https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/"
-    },
-    {
-      "id": "guardian-ai-poll",
+      "id": "171936b38ca0",
       "category": "Policy",
-      "title": "Transatlantic Poll Shows High Distrust & Push to Slow AI",
-      "summary": "A YouGov survey across the US, UK, Denmark, France, Germany, and Italy found pessimism about AI's societal impact outpaces optimism roughly 2-to-1, with bipartisan backing for stronger rules.",
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF...",
       "bullets": [
-        "62–80% have little or no confidence in AI firms to develop technology responsibly.",
-        "54–61% favor slowing AI development down; 49–71% say regulation is too light."
+        "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your...",
+        "And the truth is you shouldn’t have to work so hard to protect it on your own."
       ],
-      "metric": "62–80% Distrust",
-      "source": "The Guardian",
+      "metric": "EFF Updates",
+      "source": "EFF Updates",
       "date": "Dec 26, 2026",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
     },
     {
-      "id": "india-algo-audits",
-      "category": "Policy",
-      "title": "India IT Minister Calls for Independent Algorithm Audits",
-      "summary": "Union Minister Ashwini Vaishnaw pushed for independent experts to audit online platform recommendation algorithms to safeguard children, alongside stricter age-gating and ad-tracking limits.",
-      "bullets": [
-        "Part of a new online safety consultation paper released by the IT Ministry.",
-        "Emphasizes stronger parental controls and curbing targeted ads aimed at minors."
-      ],
-      "metric": "MeitY Consultation",
-      "source": "ANI / PIB",
-      "date": "Dec 27, 2026",
-      "url": "https://www.aninews.in/news/business/vaishnaw-calls-for-independent-audits-of-online-platforms-algorithms-to-protect-children20261227155248/"
-    },
-    {
-      "id": "gadgets-2026-roundup",
+      "id": "ffca1c17f501",
       "category": "Tech",
-      "title": "2026 Tech Standouts: MacBook Neo, iPhone Duo & EU Batteries",
-      "summary": "Even as AI data-center buildouts fueled \"RAMageddon\" component price hikes, 2026 brought standout hardware shifts—from a budget MacBook on an iPhone chip to slimmer smart rings.",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm...",
       "bullets": [
-        "Apple launched the £599 MacBook Neo (later +£100) and £1,999 foldable iPhone Duo.",
-        "EU user-replaceable battery mandate takes effect Feb 18, 2027 across many devices."
+        "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less...",
+        "Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off)..."
       ],
-      "metric": "EU Rule: Feb 2027",
-      "source": "The Guardian",
-      "date": "Dec 27, 2026",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5"
+      "metric": "The Verge",
+      "source": "The Verge",
+      "date": "Dec 28, 2026",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+    },
+    {
+      "id": "2009505fb5e4",
+      "category": "AI",
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower...",
+      "bullets": [
+        "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta.",
+        "It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium."
+      ],
+      "metric": "InfoQ",
+      "source": "InfoQ",
+      "date": "Dec 29, 2026",
+      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+      "id": "524da6f3b0aa",
+      "category": "Cybersecurity",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "bullets": [
+        "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data...",
+        "Full technical details and context available from BleepingComputer."
+      ],
+      "metric": "BleepingComputer",
+      "source": "BleepingComputer",
+      "date": "Dec 29, 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+      "id": "d9045de90a81",
+      "category": "IT & Cloud",
+      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+      "bullets": [
+        "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+        "Full technical details and context available from The Register."
+      ],
+      "metric": "The Register",
+      "source": "The Register",
+      "date": "Dec 29, 2026",
+      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472"
+    },
+    {
+      "id": "626c2a3bbb21",
+      "category": "Hardware",
+      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop...",
+      "summary": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
+      "bullets": [
+        "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to...",
+        "Full technical details and context available from Tom's Hardware."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 29, 2026",
+      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent"
+    },
+    {
+      "id": "f209a8fe6d0d",
+      "category": "Tech",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and...",
+      "bullets": [
+        "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen.",
+        "The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos..."
+      ],
+      "metric": "The Verge",
+      "source": "The Verge",
+      "date": "Dec 28, 2026",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
+    },
+    {
+      "id": "44b89d9f6b0b",
+      "category": "AI",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "summary": "The Claudefather is watching",
+      "bullets": [
+        "Reported by The Register (Dec 28, 2026).",
+        "Open the full article via Read source for complete details."
+      ],
+      "metric": "The Register",
+      "source": "The Register",
+      "date": "Dec 28, 2026",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "id": "10b019e7896d",
+      "category": "Cybersecurity",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is...",
+      "bullets": [
+        "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under...",
+        "The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that..."
+      ],
+      "metric": "The Hacker News",
+      "source": "The Hacker News",
+      "date": "Dec 29, 2026",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+      "id": "fe77d07c53a1",
+      "category": "IT & Cloud",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8...",
+      "bullets": [
+        "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four...",
+        "The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical."
+      ],
+      "metric": "The Hacker News",
+      "source": "The Hacker News",
+      "date": "Dec 29, 2026",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    },
+    {
+      "id": "272320653900",
+      "category": "Hardware",
+      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x...",
+      "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+      "bullets": [
+        "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the...",
+        "Full technical details and context available from Tom's Hardware."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 29, 2026",
+      "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
     }
   ]
 }
