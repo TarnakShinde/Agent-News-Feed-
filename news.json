@@ -1,219 +1,219 @@
 {
-  "updated_at": "2026-12-29T12:10:52.492056+00:00",
-  "display_date": "Dec 29, 2026",
+  "updated_at": "2026-12-30T11:40:13.205812+00:00",
+  "display_date": "Dec 30, 2026",
   "schedule_label": "Daily at 9:30 AM IST",
   "source_mode": "rss",
   "feeds_ok": 13,
   "stories": [
     {
-      "id": "711573dcb633",
+      "id": "89739aa9285f",
       "category": "AI",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed...",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report",
+      "summary": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday, citing people...",
       "bullets": [
-        "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some...",
-        "Full technical details and context available from The Verge."
+        "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips in the first such...",
+        "Full technical details and context available from ET Tech."
       ],
-      "metric": "The Verge",
-      "source": "The Verge",
-      "date": "Dec 29, 2026",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      "metric": "ET Tech",
+      "source": "ET Tech",
+      "date": "Dec 30, 2026",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms"
     },
     {
-      "id": "1f8a48d3aba0",
+      "id": "64b79f7671e1",
       "category": "Cybersecurity",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by...",
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of...",
+      "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those...",
       "bullets": [
-        "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication...",
-        "Full technical details and context available from BleepingComputer."
+        "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test...",
+        "Full technical details and context available from Tom's Hardware."
       ],
-      "metric": "BleepingComputer",
-      "source": "BleepingComputer",
-      "date": "Dec 29, 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 30, 2026",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
     },
     {
-      "id": "9b6afe853cdf",
+      "id": "308169f4c25b",
       "category": "IT & Cloud",
-      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting...",
+      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint...",
+      "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
       "bullets": [
-        "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search...",
-        "It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based..."
+        "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for...",
+        "Full technical details and context available from Tom's Hardware."
       ],
-      "metric": "InfoQ",
-      "source": "InfoQ",
-      "date": "Dec 29, 2026",
-      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 30, 2026",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception"
     },
     {
-      "id": "6eb6dc34d3f4",
+      "id": "b8f00483fe3c",
       "category": "Hardware",
-      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly...",
-      "summary": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone...",
+      "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
       "bullets": [
-        "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea...",
+        "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't...",
         "Full technical details and context available from Tom's Hardware."
       ],
       "metric": "Tom's Hardware",
       "source": "Tom's Hardware",
       "date": "Dec 29, 2026",
-      "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks"
     },
     {
-      "id": "171936b38ca0",
+      "id": "495c66001270",
       "category": "Policy",
-      "title": "Meeting the Moment: Reclaiming Control of Your Data",
-      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF...",
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world...",
       "bullets": [
-        "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your...",
-        "And the truth is you shouldn’t have to work so hard to protect it on your own."
+        "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free.",
+        "The internet is where we learn, organize, and build community."
       ],
       "metric": "EFF Updates",
       "source": "EFF Updates",
-      "date": "Dec 26, 2026",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+      "date": "Dec 29, 2026",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one"
     },
     {
-      "id": "ffca1c17f501",
+      "id": "b0383381971f",
       "category": "Tech",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm...",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically...",
       "bullets": [
-        "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less...",
-        "Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off)..."
+        "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you...",
+        "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel..."
       ],
       "metric": "The Verge",
       "source": "The Verge",
-      "date": "Dec 28, 2026",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+      "date": "Dec 30, 2026",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     },
     {
-      "id": "2009505fb5e4",
+      "id": "1a55f8f206ed",
       "category": "AI",
-      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
-      "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower...",
+      "title": "Meta AI chief Alexandr Wang apologises for slur, says NYT excerpts taken out of context",
+      "summary": "Meta's chief of artificial intelligence Alexandr Wang apologized on Tuesday for using an ableist slur and other \"provocative\" language after The New York Times published excerpts from a private meeting he attended last summer. \"I...",
       "bullets": [
-        "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta.",
-        "It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium."
+        "Meta's chief of artificial intelligence Alexandr Wang apologized on Tuesday for using an ableist slur and other \"provocative\"...",
+        "\"I apologize for language I used at a private event last summer."
       ],
-      "metric": "InfoQ",
-      "source": "InfoQ",
-      "date": "Dec 29, 2026",
-      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "metric": "ET Tech",
+      "source": "ET Tech",
+      "date": "Dec 30, 2026",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms"
     },
     {
-      "id": "524da6f3b0aa",
+      "id": "b31abb41083e",
       "category": "Cybersecurity",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "bullets": [
-        "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data...",
+        "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas...",
         "Full technical details and context available from BleepingComputer."
       ],
       "metric": "BleepingComputer",
       "source": "BleepingComputer",
-      "date": "Dec 29, 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      "date": "Dec 30, 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
     },
     {
-      "id": "d9045de90a81",
+      "id": "647595670c67",
       "category": "IT & Cloud",
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+      "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+      "summary": "The vision has changed in the last 27 years",
       "bullets": [
-        "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+        "The vision has changed in the last 27 years",
         "Full technical details and context available from The Register."
       ],
       "metric": "The Register",
       "source": "The Register",
-      "date": "Dec 29, 2026",
-      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472"
+      "date": "Dec 30, 2026",
+      "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588"
     },
     {
-      "id": "626c2a3bbb21",
+      "id": "9228559bb965",
       "category": "Hardware",
-      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop...",
-      "summary": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "bullets": [
-        "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to...",
-        "Full technical details and context available from Tom's Hardware."
+        "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more...",
+        "Full technical details and context available from TechCrunch AI."
       ],
-      "metric": "Tom's Hardware",
-      "source": "Tom's Hardware",
+      "metric": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "date": "Dec 29, 2026",
-      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent"
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
-      "id": "f209a8fe6d0d",
-      "category": "Tech",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and...",
+      "id": "aafcdfcb8a4b",
+      "category": "Policy",
+      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+      "summary": "This year, we saw unprecedented attacks on our rights to speak out. EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the government, documenting immigration...",
       "bullets": [
-        "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen.",
-        "The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos..."
+        "This year, we saw unprecedented attacks on our rights to speak out.",
+        "EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the..."
       ],
-      "metric": "The Verge",
-      "source": "The Verge",
-      "date": "Dec 28, 2026",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
+      "metric": "EFF Updates",
+      "source": "EFF Updates",
+      "date": "Dec 29, 2026",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online"
     },
     {
-      "id": "44b89d9f6b0b",
-      "category": "AI",
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "summary": "The Claudefather is watching",
+      "id": "fab046b231ac",
+      "category": "Tech",
+      "title": "Nexus, Bessemer-backed MoveInSync files draft papers for IPO",
+      "summary": "MoveInSync's IPO pairs a new share issue with an offer for sale, allowing Nexus and the founders to divest holdings. The company says proceeds will go toward debt repayment and acquisitions, following a growth strategy that has...",
       "bullets": [
-        "Reported by The Register (Dec 28, 2026).",
-        "Open the full article via Read source for complete details."
+        "MoveInSync's IPO pairs a new share issue with an offer for sale, allowing Nexus and the founders to divest holdings.",
+        "The company says proceeds will go toward debt repayment and acquisitions, following a growth strategy that has included takeovers."
+      ],
+      "metric": "ET Tech",
+      "source": "ET Tech",
+      "date": "Dec 30, 2026",
+      "url": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms"
+    },
+    {
+      "id": "fe00794231f4",
+      "category": "AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "bullets": [
+        "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "Full technical details and context available from TechCrunch AI."
+      ],
+      "metric": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "date": "Dec 30, 2026",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "id": "488180969009",
+      "category": "Cybersecurity",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories...",
+      "bullets": [
+        "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a...",
+        "The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to..."
+      ],
+      "metric": "The Hacker News",
+      "source": "The Hacker News",
+      "date": "Dec 30, 2026",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+      "id": "93af9a2fdd53",
+      "category": "IT & Cloud",
+      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+      "summary": "Take a number and put your name on the list – yes, it'll be a long wait",
+      "bullets": [
+        "Take a number and put your name on the list – yes, it'll be a long wait",
+        "Full technical details and context available from The Register."
       ],
       "metric": "The Register",
       "source": "The Register",
-      "date": "Dec 28, 2026",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-    },
-    {
-      "id": "10b019e7896d",
-      "category": "Cybersecurity",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is...",
-      "bullets": [
-        "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under...",
-        "The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that..."
-      ],
-      "metric": "The Hacker News",
-      "source": "The Hacker News",
-      "date": "Dec 29, 2026",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    },
-    {
-      "id": "fe77d07c53a1",
-      "category": "IT & Cloud",
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8...",
-      "bullets": [
-        "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four...",
-        "The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical."
-      ],
-      "metric": "The Hacker News",
-      "source": "The Hacker News",
-      "date": "Dec 29, 2026",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-    },
-    {
-      "id": "272320653900",
-      "category": "Hardware",
-      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x...",
-      "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
-      "bullets": [
-        "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the...",
-        "Full technical details and context available from Tom's Hardware."
-      ],
-      "metric": "Tom's Hardware",
-      "source": "Tom's Hardware",
-      "date": "Dec 29, 2026",
-      "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+      "date": "Dec 30, 2026",
+      "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374"
     }
   ]
 }
