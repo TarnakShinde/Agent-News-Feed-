@@ -1,65 +1,149 @@
 {
-  "updated_at": "2026-12-31T12:01:37.289896+00:00",
-  "display_date": "Dec 31, 2026",
+  "updated_at": "2027-01-01T12:24:43.188790+00:00",
+  "display_date": "Jan 01, 2027",
   "schedule_label": "Daily at 9:30 AM IST",
   "source_mode": "rss",
-  "feeds_ok": 13,
+  "feeds_ok": 12,
   "stories": [
     {
-      "id": "2d0b88ca614a",
+      "id": "5086f69fb0e2",
       "category": "AI",
-      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight...",
+      "summary": "AI agents can withstand the tedious negotiation process of finding and buying a car.",
       "bullets": [
-        "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and...",
-        "Full technical details and context available from InfoQ."
+        "AI agents can withstand the tedious negotiation process of finding and buying a car.",
+        "Full technical details and context available from Tom's Hardware."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Jan 01, 2027",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
+    },
+    {
+      "id": "7eb745acd846",
+      "category": "Cybersecurity",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security...",
+      "bullets": [
+        "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do...",
+        "After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases..."
+      ],
+      "metric": "The Hacker News",
+      "source": "The Hacker News",
+      "date": "Jan 01, 2027",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    },
+    {
+      "id": "19a1059a5a0c",
+      "category": "IT & Cloud",
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a...",
+      "bullets": [
+        "DBTrail has added PostgreSQL support to its open source database reporting tool.",
+        "Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB..."
       ],
       "metric": "InfoQ",
       "source": "InfoQ",
       "date": "Dec 31, 2026",
-      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "id": "e18599940cbb",
-      "category": "Cybersecurity",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its...",
-      "bullets": [
-        "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident...",
-        "The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with..."
-      ],
-      "metric": "The Hacker News",
-      "source": "The Hacker News",
-      "date": "Dec 31, 2026",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
-    },
-    {
-      "id": "389bc258987f",
-      "category": "IT & Cloud",
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-      "bullets": [
-        "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-        "Full technical details and context available from The Register."
-      ],
-      "metric": "The Register",
-      "source": "The Register",
-      "date": "Dec 31, 2026",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
-    },
-    {
-      "id": "ce5036468a7d",
+      "id": "e35e4758d839",
       "category": "Hardware",
-      "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds...",
-      "summary": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs.",
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is...",
+      "summary": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
       "bullets": [
-        "A streamer used a glitch in Super Mario Bros.",
-        "to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs."
+        "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+        "Full technical details and context available from Tom's Hardware."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Jan 01, 2027",
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
+    },
+    {
+      "id": "4050bef793ae",
+      "category": "Policy",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
+      "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+      "bullets": [
+        "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner...",
+        "Full technical details and context available from Tom's Hardware."
       ],
       "metric": "Tom's Hardware",
       "source": "Tom's Hardware",
       "date": "Dec 31, 2026",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second"
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+    },
+    {
+      "id": "c6effd7a310e",
+      "category": "Tech",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas...",
+      "bullets": [
+        "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity...",
+        "Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project."
+      ],
+      "metric": "The Verge",
+      "source": "The Verge",
+      "date": "Dec 31, 2026",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "id": "ce2621cfdb8b",
+      "category": "AI",
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM...",
+      "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+      "bullets": [
+        "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or...",
+        "Full technical details and context available from Tom's Hardware."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Jan 01, 2027",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
+    },
+    {
+      "id": "90eb99858eda",
+      "category": "Cybersecurity",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security...",
+      "bullets": [
+        "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face...",
+        "The cybersecurity company blamed the incident on an internal red team exercise and"
+      ],
+      "metric": "The Hacker News",
+      "source": "The Hacker News",
+      "date": "Jan 01, 2027",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    },
+    {
+      "id": "d1ff3d934442",
+      "category": "IT & Cloud",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "summary": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required...",
+      "bullets": [
+        "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5.",
+        "With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a..."
+      ],
+      "metric": "AWS News",
+      "source": "AWS News",
+      "date": "Dec 31, 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/"
+    },
+    {
+      "id": "d3a9620f6ec9",
+      "category": "Hardware",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+      "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves...",
+      "bullets": [
+        "In a follow-up to its December 2 joint statement, five U.S.",
+        "federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based..."
+      ],
+      "metric": "Tom's Hardware",
+      "source": "Tom's Hardware",
+      "date": "Dec 31, 2026",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
     },
     {
       "id": "bc25b8d46514",
@@ -76,144 +160,60 @@
       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
     },
     {
-      "id": "96841d53f4b5",
+      "id": "0cb1bc3a7bb9",
       "category": "Tech",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for...",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing]...",
       "bullets": [
-        "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency...",
-        "Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]"
+        "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.",
+        "With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash..."
       ],
       "metric": "The Verge",
       "source": "The Verge",
       "date": "Dec 31, 2026",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
     },
     {
-      "id": "d7785d687f7f",
+      "id": "0897eed15c39",
       "category": "AI",
-      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
-      "summary": "Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably turns intents into outcomes. The best engineer...",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We...",
       "bullets": [
-        "Software engineers remain owners of the software that they produce and ship using artificial intelligence.",
-        "Their focus shifts to building a software engineering system that reliably turns intents into outcomes."
-      ],
-      "metric": "InfoQ",
-      "source": "InfoQ",
-      "date": "Dec 31, 2026",
-      "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-      "id": "1ac00fd23408",
-      "category": "Cybersecurity",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV)...",
-      "bullets": [
-        "Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console...",
-        "The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An"
+        "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform...",
+        "\"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake..."
       ],
       "metric": "The Hacker News",
       "source": "The Hacker News",
-      "date": "Dec 31, 2026",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+      "date": "Jan 01, 2027",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     },
     {
-      "id": "aba4e7701934",
-      "category": "IT & Cloud",
-      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
-      "bullets": [
-        "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
-        "Full technical details and context available from The Register."
-      ],
-      "metric": "The Register",
-      "source": "The Register",
-      "date": "Dec 31, 2026",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
-    },
-    {
-      "id": "c34c64f69028",
-      "category": "Hardware",
-      "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar...",
-      "summary": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
-      "bullets": [
-        "These satellites will support lunar missions and, eventually, the lunar surface, too.",
-        "Full technical details and context available from Tom's Hardware."
-      ],
-      "metric": "Tom's Hardware",
-      "source": "Tom's Hardware",
-      "date": "Dec 31, 2026",
-      "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links"
-    },
-    {
-      "id": "025350914eee",
-      "category": "Policy",
-      "title": "Meeting the Moment and Building the Future in 2027",
-      "summary": "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential technological moment. It is truly go time for all of us to work together to ensure artificial...",
-      "bullets": [
-        "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential...",
-        "It is truly go time for all of us to work together to ensure artificial intelligence and other technology is powering rights..."
-      ],
-      "metric": "EFF Updates",
-      "source": "EFF Updates",
-      "date": "Dec 30, 2026",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027"
-    },
-    {
-      "id": "be1c068a1efd",
-      "category": "Tech",
-      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-      "summary": "US District Judge Edward Davila in San Jose, California, said the social media companies were unlikely to show that the law violated the US Constitution's First Amendment free speech protections and Section 230 of the federal...",
-      "bullets": [
-        "US District Judge Edward Davila in San Jose, California, said the social media companies were unlikely to show that the law...",
-        "Full technical details and context available from ET Tech."
-      ],
-      "metric": "ET Tech",
-      "source": "ET Tech",
-      "date": "Dec 31, 2026",
-      "url": "https://economictimes.indiatimes.com/tech/technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/articleshow/137187877.cms"
-    },
-    {
-      "id": "5d59c2557756",
-      "category": "AI",
-      "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
-      "summary": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule...",
-      "bullets": [
-        "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for...",
-        "It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a..."
-      ],
-      "metric": "InfoQ",
-      "source": "InfoQ",
-      "date": "Dec 31, 2026",
-      "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-      "id": "b0f0f1532c1e",
+      "id": "cf288cc42e1c",
       "category": "Cybersecurity",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum...",
+      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that...",
       "bullets": [
-        "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent...",
-        "To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519..."
+        "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by...",
+        "The skills told AI coding agents to run scripts that installed a Windows infostealer."
       ],
-      "metric": "The Hacker News",
-      "source": "The Hacker News",
-      "date": "Dec 31, 2026",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+      "metric": "InfoQ",
+      "source": "InfoQ",
+      "date": "Jan 01, 2027",
+      "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "id": "f96ce5f60e8f",
+      "id": "e3018ba00ee5",
       "category": "IT & Cloud",
-      "title": "Article: Building a Self-Service Performance Testing Platform",
-      "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored...",
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in...",
       "bullets": [
-        "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200...",
-        "The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that..."
+        "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated...",
+        "Full technical details and context available from InfoQ."
       ],
       "metric": "InfoQ",
       "source": "InfoQ",
       "date": "Dec 31, 2026",
-      "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     }
   ]
 }
